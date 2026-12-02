@@ -1,0 +1,1669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>波涛影视_专业影像创作与高清视频平台_原创内容生态社区</title>
+<meta name="description" content="波涛影视官方网站，专注原创影像创作与高清视频内容分发的专业品牌平台，汇聚创作者社区，持续输出有品质、值得信赖的精品内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1b2a'/%3E%3Cpath d='M12 40c6-10 10 4 16-6s10 2 16-6 8 2 8 2v10H12z' fill='%232ee6a8'/%3E%3Ccircle cx='44' cy='20' r='6' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0d1b2a;
+  --ink-2:#16273a;
+  --line:rgba(255,255,255,.12);
+  --txt:#e9f1f7;
+  --txt-dim:#9fb2c4;
+  --neon:#2ee6a8;
+  --neon-soft:rgba(46,230,168,.14);
+  --amber:#ffd166;
+  --violet:#8f7bff;
+  --card:#132234;
+  --card-2:#0f1c2b;
+  --radius:16px;
+  --sticky:112px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--txt);
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+section{scroll-margin-top:var(--sticky)}
+:target{scroll-margin-top:var(--sticky)}
+
+/* ============ 吸顶区域：公告条 + 页头 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(9,19,30,.92);
+  border-bottom:1px solid var(--line);
+}
+.announce{
+  background:linear-gradient(90deg,#123c33,#0f2b3d 55%,#1b1f45);
+  border-bottom:1px solid rgba(46,230,168,.25);
+  font-size:13px;
+}
+.announce .container{
+  display:flex;align-items:center;gap:14px;
+  min-height:38px;padding-top:6px;padding-bottom:6px;
+}
+.announce .tag{
+  flex:0 0 auto;
+  background:var(--neon);color:#04231a;
+  font-size:11px;font-weight:800;letter-spacing:.08em;
+  padding:2px 8px;border-radius:999px;
+}
+.announce-track{
+  flex:1 1 auto;overflow:hidden;white-space:nowrap;position:relative;height:22px;
+}
+.announce-track span{
+  position:absolute;inset:0;
+  display:flex;align-items:center;gap:8px;
+  color:#d7ece4;
+  animation:slide 26s linear infinite;
+}
+.announce-track i{color:var(--neon);font-style:normal}
+@keyframes slide{
+  0%{transform:translateX(0)}
+  100%{transform:translateX(-50%)}
+}
+.announce-close{
+  flex:0 0 auto;font-size:12px;color:#8fa9b6;
+  border:1px solid var(--line);border-radius:999px;padding:1px 10px;
+}
+.announce-close:hover{color:#fff;border-color:var(--neon)}
+
+header.site{
+  border-bottom:1px solid var(--line);
+}
+.nav-row{
+  display:flex;align-items:center;gap:18px;
+  min-height:70px;
+}
+.brand{
+  display:flex;align-items:center;gap:10px;flex:0 0 auto;
+}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(145deg,#173b52,#0e2436);
+  border:1px solid rgba(46,230,168,.4);
+  display:grid;place-items:center;
+}
+.brand-name{font-weight:800;font-size:19px;letter-spacing:.06em}
+.brand-name em{font-style:normal;color:var(--neon)}
+.brand-sub{display:block;font-size:10.5px;color:var(--txt-dim);letter-spacing:.22em;font-weight:400}
+nav.main{
+  display:flex;align-items:center;gap:4px;flex:1 1 auto;
+}
+nav.main a{
+  font-size:14px;color:var(--txt-dim);padding:8px 11px;border-radius:9px;
+  transition:color .2s,background .2s;
+  white-space:nowrap;
+}
+nav.main a:hover{color:#fff;background:rgba(255,255,255,.06)}
+nav.main a.active{color:var(--neon);background:var(--neon-soft)}
+.nav-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:7px;
+  background:var(--card-2);border:1px solid var(--line);
+  border-radius:999px;padding:6px 12px;min-width:200px;
+}
+.search-box input{
+  background:none;border:0;outline:none;color:var(--txt);
+  font-size:13.5px;width:100%;
+}
+.search-box input::placeholder{color:#6f8598}
+.search-box svg{flex:0 0 auto;opacity:.7}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border-radius:999px;font-size:14px;font-weight:600;
+  padding:10px 20px;transition:transform .18s,box-shadow .18s,background .18s,border-color .18s;
+}
+.btn-primary{background:var(--neon);color:#052b21;box-shadow:0 8px 22px rgba(46,230,168,.24)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(46,230,168,.34)}
+.btn-ghost{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.02)}
+.btn-ghost:hover{border-color:var(--neon);color:var(--neon);transform:translateY(-2px)}
+.burger{
+  display:none;width:42px;height:42px;border-radius:11px;
+  border:1px solid var(--line);place-items:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--txt);margin:3.5px 0;border-radius:2px;transition:.2s}
+.burger.open span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 16px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:11px 4px;color:var(--txt-dim);font-size:15px;border-bottom:1px dashed rgba(255,255,255,.07)}
+.mobile-nav a:hover{color:var(--neon)}
+.mobile-search{display:flex;gap:8px;margin-top:12px}
+
+/* ============ 首屏 ============ */
+.hero{padding:56px 0 42px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-10% -20% auto auto;width:640px;height:640px;
+  background:radial-gradient(circle,rgba(46,230,168,.16),transparent 62%);
+  pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;left:-160px;bottom:-220px;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(143,123,255,.16),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:48px;align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:var(--neon);
+  border:1px solid rgba(46,230,168,.34);border-radius:999px;
+  padding:5px 14px;background:var(--neon-soft);margin-bottom:20px;
+}
+h1.hero-title{
+  font-size:clamp(32px,4.6vw,52px);
+  font-weight:900;letter-spacing:.02em;line-height:1.16;
+}
+h1.hero-title em{
+  font-style:normal;
+  background:linear-gradient(96deg,var(--neon),var(--amber));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{
+  margin-top:20px;font-size:15.5px;color:var(--txt-dim);max-width:560px;
+}
+.hero-desc{
+  margin-top:14px;font-size:14.5px;color:#c3d3e0;max-width:580px;
+}
+.hero-desc strong{color:var(--neon);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;margin-top:32px;max-width:600px;
+}
+.stat{
+  background:linear-gradient(170deg,rgba(255,255,255,.05),rgba(255,255,255,.01));
+  border:1px solid var(--line);border-radius:14px;padding:14px 15px;
+}
+.stat b{display:block;font-size:23px;color:#fff;letter-spacing:.02em}
+.stat b i{font-style:normal;font-size:13px;color:var(--neon);margin-left:2px}
+.stat span{font-size:12.5px;color:var(--txt-dim)}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(46,230,168,.24);
+  box-shadow:0 30px 70px rgba(0,0,0,.55);
+  aspect-ratio:16/11;background:var(--card-2);
+}
+.hero-frame svg{width:100%;height:100%;display:block}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;
+  background:#0a1a26;border:1px solid rgba(46,230,168,.36);
+  border-radius:14px;padding:12px 16px;
+  box-shadow:0 16px 40px rgba(0,0,0,.5);
+  display:flex;align-items:center;gap:11px;max-width:290px;
+}
+.hero-badge .pulse{
+  width:9px;height:9px;border-radius:50%;background:var(--neon);
+  box-shadow:0 0 0 0 rgba(46,230,168,.6);animation:pulse 2s infinite;flex:0 0 auto;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(46,230,168,.55)}
+  70%{box-shadow:0 0 0 12px rgba(46,230,168,0)}
+  100%{box-shadow:0 0 0 0 rgba(46,230,168,0)}
+}
+.hero-badge p{font-size:12.5px;color:#cfe0ea;line-height:1.5}
+.hero-badge p b{color:var(--neon);display:block;font-size:13.5px}
+
+/* ============ 通用板块 ============ */
+.block{padding:64px 0;border-top:1px solid var(--line)}
+.block-head{max-width:760px;margin-bottom:34px}
+.kicker{
+  font-size:12px;letter-spacing:.2em;color:var(--neon);
+  text-transform:uppercase;margin-bottom:12px;display:block;
+}
+.block-head h2{
+  font-size:clamp(24px,3vw,33px);font-weight:800;letter-spacing:.02em;
+}
+.block-head p{margin-top:14px;color:var(--txt-dim);font-size:14.8px}
+.block-head strong{color:#dceaf3;font-weight:600}
+
+/* 解析区（图文交替单列） */
+.essay-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:44px;align-items:start}
+.essay h3{
+  font-size:19px;font-weight:700;margin-top:30px;margin-bottom:11px;
+  padding-left:14px;position:relative;color:#fff;
+}
+.essay h3::before{
+  content:"";position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;
+  background:linear-gradient(180deg,var(--neon),var(--violet));
+}
+.essay h3:first-child{margin-top:0}
+.essay p{color:#c5d4df;font-size:14.8px;margin-bottom:13px}
+.essay p strong{color:var(--neon);font-weight:600}
+.essay-figure{
+  border-radius:18px;overflow:hidden;border:1px solid var(--line);
+  background:var(--card-2);aspect-ratio:4/5;
+}
+.essay-figure svg{width:100%;height:100%;display:block}
+.essay-figure + .essay-figure{margin-top:22px;aspect-ratio:16/10}
+.figcap{font-size:12px;color:#7f96a8;margin-top:9px;padding-left:2px}
+
+/* 热门视频：单列图文列表 */
+.video-list{display:flex;flex-direction:column;gap:18px}
+.video-lead{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  gap:26px;
+  background:linear-gradient(150deg,rgba(46,230,168,.07),rgba(143,123,255,.05));
+  border:1px solid var(--line);border-radius:20px;padding:22px;
+  transition:border-color .2s,transform .2s;
+}
+.video-lead:hover{border-color:rgba(46,230,168,.45);transform:translateY(-3px)}
+.video-cover{border-radius:13px;overflow:hidden;aspect-ratio:16/9;background:#0b1826;position:relative}
+.video-cover svg{width:100%;height:100%;display:block}
+.play-dot{
+  position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+}
+.play-dot i{
+  width:52px;height:52px;border-radius:50%;
+  background:rgba(8,20,30,.62);border:1px solid rgba(46,230,168,.7);
+  display:grid;place-items:center;
+  transition:transform .2s,background .2s;
+}
+.video-lead:hover .play-dot i{transform:scale(1.08);background:rgba(46,230,168,.28)}
+.video-lead h3{font-size:20px;font-weight:800;margin-bottom:10px;color:#fff}
+.meta-line{
+  display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:#8ea5b7;margin-bottom:12px;
+}
+.meta-line b{color:#cfe0ea;font-weight:600}
+.video-lead p.summary{font-size:14px;color:#c2d1dd}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tag{
+  font-size:11.5px;color:#9fd8c6;background:rgba(46,230,168,.1);
+  border:1px solid rgba(46,230,168,.26);border-radius:999px;padding:2px 10px;
+}
+.tag.v{color:#c3bafa;background:rgba(143,123,255,.12);border-color:rgba(143,123,255,.3)}
+.tag.a{color:#ffdd9a;background:rgba(255,209,102,.1);border-color:rgba(255,209,102,.28)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mini-btn{
+  font-size:12.5px;color:#b9cad6;border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;display:inline-flex;align-items:center;gap:6px;
+  transition:.18s;background:rgba(255,255,255,.02);
+}
+.mini-btn:hover{color:var(--neon);border-color:rgba(46,230,168,.5)}
+.mini-btn.on{color:var(--neon);border-color:rgba(46,230,168,.6);background:var(--neon-soft)}
+.mini-btn.liked{color:#ff8fa3;border-color:rgba(255,143,163,.5);background:rgba(255,143,163,.1)}
+.video-rows{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.video-row{
+  display:grid;grid-template-columns:46px minmax(0,1fr) auto;
+  gap:16px;align-items:center;padding:18px 20px;
+  border-bottom:1px solid var(--line);
+  transition:background .2s;
+}
+.video-row:last-child{border-bottom:0}
+.video-row:hover{background:rgba(255,255,255,.035)}
+.video-row .idx{
+  font-size:16px;font-weight:800;color:var(--neon);opacity:.85;
+  font-family:ui-monospace,Menlo,Consolas,monospace;
+}
+.video-row h4{font-size:15.5px;font-weight:700;color:#eaf3f9;margin-bottom:5px}
+.video-row .sm{font-size:13px;color:#93a9ba}
+.video-row .sm b{color:#b9cddb;font-weight:600}
+.row-stats{display:flex;gap:14px;font-size:12px;color:#7f96a8;justify-content:flex-end;flex-wrap:wrap}
+.row-stats span{white-space:nowrap}
+.row-stats i{font-style:normal;color:#a9bccb}
+
+/* 专题：三列等高 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:22px;display:flex;flex-direction:column;gap:14px;
+  transition:transform .2s,border-color .2s;
+}
+.topic:hover{transform:translateY(-4px);border-color:rgba(46,230,168,.4)}
+.topic-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.status{
+  font-size:11px;letter-spacing:.06em;border-radius:999px;padding:2px 10px;
+  border:1px solid rgba(46,230,168,.35);color:var(--neon);background:var(--neon-soft);
+}
+.status.warm{border-color:rgba(255,209,102,.4);color:var(--amber);background:rgba(255,209,102,.1)}
+.status.cool{border-color:rgba(143,123,255,.42);color:#c0b6ff;background:rgba(143,123,255,.12)}
+.topic h3{font-size:18px;font-weight:800}
+.topic p{font-size:13.5px;color:#a9bcca}
+.topic ol{display:flex;flex-direction:column;gap:8px;border-top:1px dashed rgba(255,255,255,.1);padding-top:12px}
+.topic ol li{font-size:13px;color:#c5d4df;display:flex;gap:8px}
+.topic ol li::before{content:"›";color:var(--neon);font-weight:800}
+.topic .count{font-size:12px;color:#7f96a8;margin-top:auto}
+
+/* 作者：双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{
+  display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+  background:var(--card-2);border:1px solid var(--line);border-radius:18px;padding:20px;
+  transition:border-color .2s,transform .2s;
+}
+.author:hover{border-color:rgba(143,123,255,.45);transform:translateY(-3px)}
+.avatar{
+  width:64px;height:64px;border-radius:16px;display:grid;place-items:center;
+  font-size:22px;font-weight:800;color:#04191a;
+}
+.author h3{font-size:16.5px;font-weight:800;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.badge{font-size:10.5px;font-weight:600;color:#0b2733;background:var(--neon);border-radius:999px;padding:1px 8px}
+.author .field{font-size:12.5px;color:var(--neon);margin-top:3px}
+.author p{font-size:13.3px;color:#a9bcca;margin-top:9px}
+.author .nums{display:flex;gap:14px;font-size:12px;color:#8ea5b7;margin-top:10px;flex-wrap:wrap}
+.author .nums b{color:#d6e5ef;font-weight:700}
+.author .open-bio{
+  margin-top:12px;font-size:12.5px;color:#c0b6ff;border:1px solid rgba(143,123,255,.4);
+  border-radius:999px;padding:4px 12px;transition:.18s;
+}
+.author .open-bio:hover{background:rgba(143,123,255,.16);color:#fff}
+
+/* 评论：双列短评 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{
+  background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));
+  border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+}
+.comment .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.comment .dot{
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;font-weight:700;color:#08231d;flex:0 0 auto;
+}
+.comment .who b{font-size:13.5px;color:#e5f0f7;font-weight:700}
+.comment .who span{font-size:11.5px;color:#7f96a8;margin-left:auto}
+.comment p{font-size:13.6px;color:#b9cad6}
+.comment .stars{color:var(--amber);font-size:12px;letter-spacing:2px;margin-bottom:7px}
+.comment.wide{grid-column:1/-1}
+
+/* 榜单 + 数据 */
+.rank-wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:start}
+.rank-list{border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.rank-item{
+  display:grid;grid-template-columns:36px minmax(0,1fr) 92px;gap:14px;align-items:center;
+  padding:15px 18px;border-bottom:1px solid var(--line);
+}
+.rank-item:last-child{border-bottom:0}
+.rank-item .no{font-weight:800;color:var(--neon);font-family:ui-monospace,monospace}
+.rank-item h4{font-size:14.5px;font-weight:700;color:#e8f2f8}
+.rank-item .sub{font-size:12px;color:#869cae;margin-top:2px}
+.bar{height:6px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--neon),var(--violet));border-radius:6px}
+.rank-side{display:flex;flex-direction:column;gap:16px}
+.side-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;
+}
+.side-card h3{font-size:15.5px;font-weight:800;margin-bottom:12px}
+.update-list li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.09);font-size:13.3px;color:#b5c7d4}
+.update-list li:last-child{border-bottom:0}
+.update-list time{flex:0 0 auto;color:var(--neon);font-size:12px;font-family:ui-monospace,monospace}
+
+/* 灵感 & FAQ */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.idea-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.idea{
+  border:1px solid var(--line);border-radius:15px;padding:16px 17px;
+  background:linear-gradient(160deg,rgba(143,123,255,.1),rgba(46,230,168,.04));
+}
+.idea b{display:block;font-size:14px;color:#fff;margin-bottom:6px}
+.idea p{font-size:12.8px;color:#a9bcca}
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details{
+  border:1px solid var(--line);border-radius:14px;background:var(--card-2);
+  padding:0 18px;transition:border-color .2s;
+}
+details[open]{border-color:rgba(46,230,168,.4)}
+summary{
+  cursor:pointer;list-style:none;padding:15px 0;font-size:14.5px;font-weight:600;color:#e6f1f8;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-weight:800;font-size:17px;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:13.4px;color:#a9bcca;padding-bottom:16px}
+
+/* 合作墙 */
+.partner-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{
+  border:1px solid var(--line);border-radius:14px;padding:16px;
+  display:flex;align-items:center;gap:11px;background:rgba(255,255,255,.02);
+  transition:.2s;
+}
+.partner:hover{border-color:rgba(46,230,168,.4);background:rgba(46,230,168,.05)}
+.partner .pico{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  display:grid;place-items:center;font-weight:800;font-size:14px;color:#052b21;
+}
+.partner b{font-size:13.5px;display:block;color:#e2eef6}
+.partner span{font-size:11.5px;color:#8199ab}
+
+/* 页脚 */
+footer.site{
+  border-top:1px solid var(--line);padding:52px 0 30px;background:#08141f;
+}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot-brand p{font-size:13.5px;color:#8ea5b7;margin-top:14px;max-width:340px}
+.foot-col h4{font-size:13px;color:#d6e5ef;margin-bottom:13px;letter-spacing:.08em}
+.foot-col a,.foot-col li{display:block;font-size:13px;color:#8ea5b7;margin-bottom:9px;transition:color .18s}
+.foot-col a:hover{color:var(--neon)}
+.foot-bottom{
+  margin-top:38px;padding-top:22px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;
+  font-size:12.5px;color:#75909f;
+}
+.foot-bottom .beian{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* 浮层与交互 */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#0e2a26;border:1px solid rgba(46,230,168,.5);color:#d9f5ec;
+  padding:11px 20px;border-radius:999px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.26s;z-index:120;
+  box-shadow:0 14px 40px rgba(0,0,0,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:14px;
+  background:#0f2c2a;border:1px solid rgba(46,230,168,.45);color:var(--neon);
+  display:grid;place-items:center;z-index:100;opacity:0;pointer-events:none;
+  transition:.24s;box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--neon);color:#04231a}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(3,10,16,.72);backdrop-filter:blur(6px);
+  display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  width:100%;max-width:500px;background:#0f1f2e;border:1px solid rgba(46,230,168,.32);
+  border-radius:20px;padding:26px;box-shadow:0 30px 80px rgba(0,0,0,.6);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;font-weight:800;margin-bottom:10px}
+.modal p{font-size:13.8px;color:#a9bcca}
+.modal .close-x{
+  float:right;color:#8ea5b7;font-size:20px;line-height:1;margin-top:-4px;
+}
+.modal .close-x:hover{color:var(--neon)}
+.modal-fields{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.modal-fields input,.modal-fields textarea{
+  width:100%;background:#0a1824;border:1px solid var(--line);border-radius:10px;
+  padding:10px 13px;color:var(--txt);font:inherit;font-size:13.5px;outline:none;
+}
+.modal-fields input:focus,.modal-fields textarea:focus{border-color:rgba(46,230,168,.5)}
+.modal-fields textarea{resize:vertical;min-height:88px}
+.modal-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.share-row button{
+  border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;color:#b9cad6;
+}
+.share-row button:hover{border-color:var(--neon);color:var(--neon)}
+.filter-note{
+  font-size:13px;color:var(--txt-dim);margin-bottom:16px;min-height:22px;
+}
+.filter-note b{color:var(--neon)}
+[data-title]{transition:opacity .2s}
+.hide-by-search{display:none !important}
+
+@media (max-width:960px){
+  :root{--sticky:108px}
+  nav.main,.search-box{display:none}
+  .burger{display:grid}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:34px}
+  .hero-badge{left:10px}
+  .essay-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+  .video-lead{grid-template-columns:minmax(0,1fr)}
+  .topic-grid{grid-template-columns:minmax(0,1fr)}
+  .author-grid{grid-template-columns:minmax(0,1fr)}
+  .comment-grid{grid-template-columns:minmax(0,1fr)}
+  .rank-wrap{grid-template-columns:minmax(0,1fr)}
+  .two-col{grid-template-columns:minmax(0,1fr)}
+  .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-actions .btn{flex:1 1 auto}
+}
+@media (max-width:600px){
+  .block{padding:46px 0}
+  .hero{padding:38px 0 30px}
+  .announce .container{min-height:34px}
+  .announce-track{font-size:12px}
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .idea-grid{grid-template-columns:minmax(0,1fr)}
+  .partner-wall{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .video-row{grid-template-columns:32px minmax(0,1fr);row-gap:8px}
+  .video-row .row-stats{grid-column:1/-1;justify-content:flex-start}
+  .author{grid-template-columns:minmax(0,1fr)}
+  .to-top{right:14px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ================= S1 吸顶：公告条 + 页头 ================= -->
+<div class="sticky-wrap" id="top">
+  <div class="announce" id="announceBar">
+    <div class="container">
+      <span class="tag">官方发布</span>
+      <div class="announce-track" aria-label="最新更新">
+        <span>
+          <i>12/01</i>《冬汛·浙东海岸线》系列第一集上线，4K 高清正片开放收藏
+          <i>·</i><i>11/28</i>「浪声计划」第三期创作者招募开启，投稿截止 12/20
+          <i>·</i><i>11/25</i>波涛影视创作者中心新增剪辑工程模板 12 套
+          <i>·</i><i>11/20</i>平台年度作品口碑榜开放投票，每日可投 3 次
+          <i>·</i>
+          <i>12/01</i>《冬汛·浙东海岸线》系列第一集上线，4K 高清正片开放收藏
+          <i>·</i><i>11/28</i>「浪声计划」第三期创作者招募开启，投稿截止 12/20
+          <i>·</i><i>11/25</i>波涛影视创作者中心新增剪辑工程模板 12 套
+          <i>·</i><i>11/20</i>平台年度作品口碑榜开放投票，每日可投 3 次
+          <i>·</i>
+        </span>
+      </div>
+      <button class="announce-close" id="announceClose" type="button" aria-label="收起公告">收起</button>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="container">
+      <div class="nav-row">
+        <a class="brand" href="#top" aria-label="波涛影视官网首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M2 16c3-5 5 2 8-3s5 1 8-3 4 2 4 2v6H2z" fill="#2ee6a8"/>
+              <circle cx="17" cy="7" r="3" fill="#ffd166"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">波涛<em>影视</em></span>
+            <span class="brand-sub">BOTAO FILM</span>
+          </span>
+        </a>
+
+        <nav class="main" aria-label="主导航">
+          <a class="active" href="#top">首页</a>
+          <a href="#videos">热门视频</a>
+          <a href="#topics">专题企划</a>
+          <a href="#creators">创作者</a>
+          <a href="#ranks">口碑榜</a>
+          <a href="#faq">帮助中心</a>
+        </nav>
+
+        <div class="nav-tools">
+          <div class="search-box">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9fb2c4" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <input id="searchInput" type="search" placeholder="搜索视频、创作者或专题" aria-label="站内搜索">
+          </div>
+          <button class="btn btn-primary" type="button" data-open="submitModal">我要投稿</button>
+          <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav">
+        <a href="#top">首页</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#ranks">口碑榜</a>
+        <a href="#faq">帮助中心</a>
+        <div class="mobile-search">
+          <div class="search-box" style="min-width:0;flex:1 1 auto">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9fb2c4" stroke-width="2">
+              <circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>
+            </svg>
+            <input id="searchInputMobile" type="search" placeholder="搜索内容" aria-label="站内搜索（移动端）">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main>
+
+<!-- ================= S2 品牌首屏 ================= -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">波涛影视官方网站 · 原创影像品牌</span>
+        <h1 class="hero-title" id="heroTitle">波涛影视：把<em>真实的海与光</em>拍成高清影像</h1>
+        <p class="hero-lead">一家深耕海岸与城市影像的原创视频品牌平台，以专业拍摄与长期运营的创作者社区，持续输出值得信赖的精品内容。</p>
+        <p class="hero-desc">作为<span style="color:#4bf0be;font-weight:600">波涛影视</span>的官方网站，我们围绕“记录、教学、对话”三条主线，搭建从选题策划、拍摄执行到后期分发的完整内容生态：让专业创作者被看见，让企业与观众找到高品质的影像表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看正片</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">提交作品</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1260<i>+</i></b><span>原创作品收录</span></div>
+          <div class="stat"><b>4.8<i>亿</i></b><span>累计正版播放</span></div>
+          <div class="stat"><b>86<i>位</i></b><span>签约创作者</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <svg viewBox="0 0 800 560" role="img" aria-label="波涛影视品牌主视觉：夜晚海面浪涌与摄影机剪影">
+            <defs>
+              <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0a1e30"/><stop offset=".55" stop-color="#123a4d"/><stop offset="1" stop-color="#1c5a5a"/>
+              </linearGradient>
+              <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#144a52"/><stop offset=".6" stop-color="#0c2c3c"/><stop offset="1" stop-color="#081a26"/>
+              </linearGradient>
+              <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#2ee6a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffd166" stop-opacity=".25"/>
+              </linearGradient>
+              <radialGradient id="sunG" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#ffe6a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="800" height="560" fill="url(#skyG)"/>
+            <circle cx="590" cy="160" r="120" fill="url(#sunG)"/>
+            <circle cx="590" cy="160" r="34" fill="#ffe9b8" opacity=".9"/>
+            <g opacity=".85">
+              <path d="M0 300c70-26 120 14 190-4s130-30 200-6 150 26 220 6 130-20 190 2v42H0z" fill="#0f3547" opacity=".8"/>
+            </g>
+            <rect y="330" width="800" height="230" fill="url(#seaG)"/>
+            <g stroke="#2ee6a8" stroke-opacity=".55" fill="none" stroke-width="2">
+              <path d="M-20 400c70-22 120 18 200-6s140 18 220-8 160 22 240-6 130 16 190-6"/>
+              <path d="M-20 446c60-20 130 16 210-8s150 16 230-10 150 20 230-6 120 14 180-4" stroke-opacity=".35"/>
+              <path d="M-20 494c80-18 120 14 210-8s140 12 220-8 140 16 220-6 130 12 180-4" stroke-opacity=".2"/>
+            </g>
+            <g fill="#eaf7ff" opacity=".85">
+              <circle cx="180" cy="120" r="2"/><circle cx="250" cy="80" r="1.6"/><circle cx="330" cy="140" r="2.2"/>
+              <circle cx="110" cy="200" r="1.6"/><circle cx="700" cy="90" r="2"/><circle cx="470" cy="70" r="1.5"/>
+            </g>
+            <!-- 摄影机剪影 -->
+            <g transform="translate(150,300)">
+              <rect x="0" y="34" width="150" height="76" rx="9" fill="#07161f" stroke="#2ee6a8" stroke-opacity=".5"/>
+              <rect x="22" y="8" width="72" height="30" rx="7" fill="#07161f" stroke="#2ee6a8" stroke-opacity=".45"/>
+              <circle cx="58" cy="72" r="22" fill="none" stroke="#ffd166" stroke-opacity=".8" stroke-width="3"/>
+              <circle cx="58" cy="72" r="9" fill="#2ee6a8" opacity=".8"/>
+              <path d="M150 52l52-22v66l-52-22z" fill="#07161f" stroke="#2ee6a8" stroke-opacity=".4"/>
+              <rect x="34" y="118" width="90" height="8" rx="4" fill="#0b2430"/>
+            </g>
+            <g opacity=".9">
+              <rect x="560" y="392" width="170" height="88" rx="10" fill="#0a1f2b" stroke="#ffd166" stroke-opacity=".35"/>
+              <rect x="576" y="410" width="90" height="7" rx="3.5" fill="#2ee6a8" opacity=".7"/>
+              <rect x="576" y="426" width="128" height="6" rx="3" fill="#7fd8c2" opacity=".4"/>
+              <rect x="576" y="442" width="66" height="6" rx="3" fill="#ffd166" opacity=".5"/>
+              <rect x="576" y="458" width="110" height="6" rx="3" fill="#7fd8c2" opacity=".3"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          <p><b>正在拍摄</b>冬汛·浙东海岸线 第 2 集 · 4K 高清素材归档中</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 关键词深度解析（正文，图文交替） ================= -->
+<section class="block" id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">品牌解析</span>
+      <h2 id="aboutTitle">读懂波涛影视：一个原创视频品牌如何把内容做成长期资产</h2>
+      <p>从一家小型拍摄工作室，到持续运营的影像内容平台，<strong>波涛影视</strong>的路径不是追逐热点，而是把每一次拍摄都沉淀成可复用的方法与可被信任的口碑。</p>
+    </div>
+
+    <div class="essay-grid">
+      <div class="essay">
+        <h3>一、定位：以海为名的原创影像品牌</h3>
+        <p>“波涛”二字来自团队最早的三条海况短片：清晨的平潮、午后的涌浪、夜里的碎光。创始人把这三段素材剪成 4 分钟的开场片，投给本地文旅活动，第一次获得公开放映的机会。此后十年，波涛影视始终把镜头对准水面、海岸与城市边缘：<strong>拍真实的生活，做专业的表达</strong>，成为品牌最稳固的定位。</p>
+        <p>作为一家以视频为核心的品牌企业，我们并不把官网当作展示橱窗，而把它当作内容生态的入口：观众在这里找到高清正片，创作者在这里找到选题与工具，企业客户在这里找到可落地的影像方案。官方网站上线的每一条内容，都经过选题会、拍摄脚本、后期审片三道流程，这也是“值得信赖”四个字的来源。</p>
+
+        <h3>二、方法：从选题到分发的四段工序</h3>
+        <p>波涛影视把制作拆成四段：选题评审、执行拍摄、后期规范、分发复盘。选题评审阶段，编辑与创作者共同评估题材的耐用度与真实性，避免为流量虚构情节；执行拍摄阶段，统一使用双机位与现场收音，保证成片品质；后期规范要求字幕、色卡、片头片尾一致，让观众在任何设备上都能获得高清观感；分发复盘则记录完播率、收藏率与评论质量，作为下一轮选题的依据。</p>
+        <p>这套方法被整理成公开课，目前已在官方平台连载 18 期。不少新人创作者在评论区反馈，第一次按规范交片后，作品的收藏量提升了一倍以上。方法一旦公开，就变成了整个社区的共同资产，这也是我们坚持做<strong>原创、正版、专业</strong>内容的底气。</p>
+
+        <h3>三、社区：创作者与观众的双向陪伴</h3>
+        <p>内容生态的活力，来自持续参与的人。波涛影视设置了三层社区机制：新人扶持计划、季度主题征集、年度口碑榜。新人扶持计划为首次投稿的创作者提供器材借用与剪辑指导；季度主题征集围绕在地文化、生活方式、创作幕后展开；年度口碑榜由观众投票与专业评审共同决定，获奖作品在官网首页获得长期推荐位。</p>
+        <p>我们更看重“陪伴”而不是“爆发”。有创作者从 2021 年起连续记录同一片滩涂的四季，第四年终于拍到了候鸟群落的完整迁飞；也有观众在评论里写下“每周五等你的更新”，这些真实的互动，比任何数据都更能说明一个平台的价值。</p>
+
+        <h3>四、责任与未来：让品质成为行业共识</h3>
+        <p>在行业观察层面，短视频产量巨大但同质化严重。波涛影视选择在垂直领域深耕，把有限资源集中在海洋影像、城市记录与创作教学三条赛道，通过公开技术标准、共享素材库、举办线下放映会的方式，推动更多团队重视拍摄与版权。我们也在官网开设正版素材授权通道，所有商用素材均可溯源，减少侵权风险。</p>
+        <p>未来三年，品牌将把创作者社区扩展到更多城市，建立区域影像档案，并把年度优秀作品整理为可长期保存的数字藏品与实体放映计划。我们相信，真正的影响力不来自一次爆发，而来自持续运营的每一个日常。</p>
+      </div>
+
+      <div>
+        <figure class="essay-figure" style="margin:0">
+          <svg viewBox="0 0 480 600" role="img" aria-label="波涛影视方法手册插画：四步制作流程与胶片齿孔">
+            <defs>
+              <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#132f3f"/><stop offset="1" stop-color="#0b1c28"/>
+              </linearGradient>
+            </defs>
+            <rect width="480" height="600" fill="url(#pg)"/>
+            <g fill="none" stroke="#2ee6a8" stroke-opacity=".18">
+              <rect x="24" y="24" width="432" height="552" rx="16"/>
+            </g>
+            <g fill="#2ee6a8" opacity=".55">
+              <rect x="24" y="46" width="10" height="14" rx="3"/><rect x="24" y="90" width="10" height="14" rx="3"/>
+              <rect x="24" y="134" width="10" height="14" rx="3"/><rect x="24" y="178" width="10" height="14" rx="3"/>
+              <rect x="24" y="222" width="10" height="14" rx="3"/><rect x="24" y="266" width="10" height="14" rx="3"/>
+              <rect x="446" y="46" width="10" height="14" rx="3"/><rect x="446" y="90" width="10" height="14" rx="3"/>
+              <rect x="446" y="134" width="10" height="14" rx="3"/><rect x="446" y="178" width="10" height="14" rx="3"/>
+              <rect x="446" y="222" width="10" height="14" rx="3"/><rect x="446" y="266" width="10" height="14" rx="3"/>
+            </g>
+            <g font-family="sans-serif" font-weight="700">
+              <text x="52" y="92" fill="#2ee6a8" font-size="14" letter-spacing="3">BOTAO · METHOD</text>
+              <text x="52" y="140" fill="#eaf7ff" font-size="30">四段工序</text>
+              <text x="52" y="176" fill="#9fb2c4" font-size="13">选题 / 拍摄 / 后期 / 复盘</text>
+            </g>
+            <g>
+              <g transform="translate(52,212)">
+                <circle cx="20" cy="20" r="20" fill="#123a4d" stroke="#2ee6a8" stroke-opacity=".6"/>
+                <text x="20" y="26" fill="#2ee6a8" font-size="16" font-weight="800" text-anchor="middle">01</text>
+                <text x="54" y="18" fill="#eaf7ff" font-size="16" font-weight="700">选题评审</text>
+                <text x="54" y="40" fill="#93a9ba" font-size="12.5">真实、耐用、可延展</text>
+              </g>
+              <g transform="translate(52,292)">
+                <circle cx="20" cy="20" r="20" fill="#123a4d" stroke="#2ee6a8" stroke-opacity=".6"/>
+                <text x="20" y="26" fill="#2ee6a8" font-size="16" font-weight="800" text-anchor="middle">02</text>
+                <text x="54" y="18" fill="#eaf7ff" font-size="16" font-weight="700">执行拍摄</text>
+                <text x="54" y="40" fill="#93a9ba" font-size="12.5">双机位 · 现场收音</text>
+              </g>
+              <g transform="translate(52,372)">
+                <circle cx="20" cy="20" r="20" fill="#2b2a4d" stroke="#8f7bff" stroke-opacity=".7"/>
+                <text x="20" y="26" fill="#c3bafa" font-size="16" font-weight="800" text-anchor="middle">03</text>
+                <text x="54" y="18" fill="#eaf7ff" font-size="16" font-weight="700">后期规范</text>
+                <text x="54" y="40" fill="#93a9ba" font-size="12.5">字幕 · 色卡 · 片头</text>
+              </g>
+              <g transform="translate(52,452)">
+                <circle cx="20" cy="20" r="20" fill="#3b3520" stroke="#ffd166" stroke-opacity=".7"/>
+                <text x="20" y="26" fill="#ffd166" font-size="16" font-weight="800" text-anchor="middle">04</text>
+                <text x="54" y="18" fill="#eaf7ff" font-size="16" font-weight="700">分发复盘</text>
+                <text x="54" y="40" fill="#93a9ba" font-size="12.5">完播 · 收藏 · 评论质量</text>
+              </g>
+            </g>
+            <g stroke="#2ee6a8" stroke-opacity=".45" stroke-dasharray="4 6">
+              <line x1="72" y1="256" x2="72" y2="292"/><line x1="72" y1="336" x2="72" y2="372"/><line x1="72" y1="416" x2="72" y2="452"/>
+            </g>
+            <rect x="52" y="510" width="376" height="46" rx="10" fill="#0a1b26" stroke="#2ee6a8" stroke-opacity=".25"/>
+            <text x="72" y="539" fill="#9fd8c6" font-size="12.5" letter-spacing="1">官方发布 · 方法论公开课 已连载 18 期</text>
+          </svg>
+        </figure>
+        <p class="figcap">图：波涛影视官方方法手册，四段工序已成为社区通用创作规范。</p>
+
+        <figure class="essay-figure" style="margin:0">
+          <svg viewBox="0 0 480 300" role="img" aria-label="波涛影视内容生态结构示意图：观众、创作者与企业三方连接">
+            <rect width="480" height="300" fill="#0b1a26"/>
+            <g stroke="#2ee6a8" stroke-opacity=".4" fill="none">
+              <circle cx="240" cy="150" r="96" stroke-dasharray="5 7"/>
+              <circle cx="240" cy="150" r="62"/>
+            </g>
+            <circle cx="240" cy="150" r="34" fill="#123a4d" stroke="#2ee6a8"/>
+            <text x="240" y="146" fill="#2ee6a8" font-size="11" text-anchor="middle" font-weight="700">内容</text>
+            <text x="240" y="160" fill="#2ee6a8" font-size="11" text-anchor="middle" font-weight="700">生态</text>
+            <g font-size="12.5" font-weight="700" text-anchor="middle">
+              <circle cx="240" cy="54" r="26" fill="#16273a" stroke="#ffd166" stroke-opacity=".6"/>
+              <text x="240" y="59" fill="#ffdd9a">观众</text>
+              <circle cx="126" cy="212" r="26" fill="#16273a" stroke="#8f7bff" stroke-opacity=".7"/>
+              <text x="126" y="217" fill="#c3bafa">创作者</text>
+              <circle cx="354" cy="212" r="26" fill="#16273a" stroke="#2ee6a8" stroke-opacity=".6"/>
+              <text x="354" y="217" fill="#9fd8c6">企业</text>
+            </g>
+            <g stroke="#ffffff" stroke-opacity=".16">
+              <line x1="240" y1="80" x2="240" y2="112"/>
+              <line x1="150" y1="196" x2="212" y2="170"/>
+              <line x1="330" y1="196" x2="268" y2="170"/>
+            </g>
+            <text x="240" y="278" fill="#7f96a8" font-size="11.5" text-anchor="middle">正片观看 · 方法共享 · 商业合作 三方循环</text>
+          </svg>
+        </figure>
+        <p class="figcap">图：观众、创作者与企业构成的内容生态循环。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S3 热门视频：重点大图 + 文字列表 ================= -->
+<section class="block" id="videos" aria-labelledby="videosTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">热门视频</span>
+      <h2 id="videosTitle">本周高热：波涛影视精品内容与正版高清正片</h2>
+      <p>以一幅重点大图配合文字列表呈现，所有条目均含标签、作者与互动数据，可直接点赞、收藏或复制分享链接。</p>
+    </div>
+
+    <p class="filter-note" id="searchNote" aria-live="polite"></p>
+
+    <div class="video-list" id="videoList">
+      <article class="video-lead" data-title="冬汛浙东海岸线第一集滩涂上的四十八小时">
+        <div class="video-cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="冬汛浙东海岸线第一集封面：晨雾滩涂与收网渔民剪影">
+            <defs>
+              <linearGradient id="c1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1b3a46"/><stop offset=".5" stop-color="#37616a"/><stop offset="1" stop-color="#8fa89a"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#c1)"/>
+            <circle cx="500" cy="86" r="52" fill="#ffe6b0" opacity=".55"/>
+            <circle cx="500" cy="86" r="26" fill="#fff3d2" opacity=".8"/>
+            <path d="M0 232c90-26 150 8 236-6s160 14 240-8 130 4 164-2v144H0z" fill="#243b3c"/>
+            <path d="M0 268c110-20 160 10 250-4s150 12 230-6 120 4 160-2v104H0z" fill="#16292c"/>
+            <g stroke="#ffd166" stroke-opacity=".5" fill="none" stroke-width="2">
+              <path d="M0 300c80-14 140 10 220-2s150 10 220-4 130 8 180-2"/>
+              <path d="M0 328c90-12 140 8 220-2s150 8 220-2 130 6 180-2" stroke-opacity=".28"/>
+            </g>
+            <g fill="#0a1a1e">
+              <path d="M148 250c8-16 20-16 28 0l6 12h-40z"/>
+              <rect x="160" y="196" width="6" height="56" rx="3"/>
+              <path d="M166 200l42-14 6 8-44 20z" opacity=".9"/>
+              <circle cx="163" cy="186" r="7"/>
+            </g>
+            <g fill="none" stroke="#e9f1f7" stroke-opacity=".35">
+              <path d="M250 236c40-10 90-10 130 0"/><path d="M262 250c34-8 78-8 110 0"/>
+            </g>
+            <rect x="24" y="24" width="70" height="24" rx="7" fill="#0a1a1e" fill-opacity=".7"/>
+            <text x="36" y="41" fill="#2ee6a8" font-size="12" font-weight="700">EP.01</text>
+            <rect x="24" y="302" width="256" height="28" rx="8" fill="#07161f" fill-opacity=".72"/>
+            <text x="38" y="321" fill="#dff0f5" font-size="13">冬汛 · 浙东海岸线 第一集</text>
+          </svg>
+          <span class="play-dot" aria-hidden="true">
+            <i>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#2ee6a8"><path d="M8 5v14l11-7z"/></svg>
+            </i>
+          </span>
+        </div>
+        <div>
+          <h3 data-title="冬汛浙东海岸线第一集滩涂上的四十八小时">冬汛 · 浙东海岸线 第一集：滩涂上的四十八小时</h3>
+          <div class="meta-line">
+            <span>作者 <b>海雾记录者</b></span><span>时长 <b>18:42</b></span><span>发布 <b>12-01</b></span>
+          </div>
+          <p class="summary">跟随三位老渔民完成一次完整的冬汛收网，从凌晨三点的潮位判断，到午后修网与分拣。全程双机位跟拍，保留现场木船摩擦与海风原声，用高清画面还原一个正在缩小的地方生产场景。</p>
+          <div class="tag-row">
+            <span class="tag">在地文化</span><span class="tag v">纪录正片</span><span class="tag a">4K 高清</span>
+          </div>
+          <div class="actions">
+            <button class="mini-btn js-like" type="button" data-count="1284">♡ 点赞 <b>1284</b></button>
+            <button class="mini-btn js-fav" type="button">☆ 收藏</button>
+            <button class="mini-btn js-share" type="button">⤴ 分享</button>
+            <button class="mini-btn js-comment" type="button">💬 评论 96</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="video-rows">
+        <article class="video-row" data-title="海雾里的三条机位海边拍摄的现场收音方案">
+          <span class="idx">02</span>
+          <div>
+            <h4>海雾里的三条机位：海边拍摄的现场收音方案</h4>
+            <div class="sm">作者 <b>收音笔记</b> · 教程干货 · 时长 12:08</div>
+          </div>
+          <div class="row-stats">
+            <span>▶ <i>8.6万</i></span><span>♡ <i>742</i></span><span>☆ <i>1.1万</i></span>
+            <button class="mini-btn js-like" type="button" data-count="742" style="padding:3px 10px">♡</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-title="跟着潮汐修一张网手作与时间的关系">
+          <span class="idx">03</span>
+          <div>
+            <h4>跟着潮汐修一张网：手作与时间的关系</h4>
+            <div class="sm">作者 <b>慢工手作</b> · 手作DIY · 时长 09:35</div>
+          </div>
+          <div class="row-stats">
+            <span>▶ <i>5.4万</i></span><span>♡ <i>518</i></span><span>☆ <i>6320</i></span>
+            <button class="mini-btn js-like" type="button" data-count="518" style="padding:3px 10px">♡</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-title="剪辑台上的一天从素材归档到成片交付">
+          <span class="idx">04</span>
+          <div>
+            <h4>剪辑台上的一天：从素材归档到成片交付</h4>
+            <div class="sm">作者 <b>剪辑师阿岚</b> · 创作幕后 · 时长 21:16</div>
+          </div>
+          <div class="row-stats">
+            <span>▶ <i>11.2万</i></span><span>♡ <i>963</i></span><span>☆ <i>2.4万</i></span>
+            <button class="mini-btn js-like" type="button" data-count="963" style="padding:3px 10px">♡</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-title="小店打烊之后一碗汤面的深夜镜头">
+          <span class="idx">05</span>
+          <div>
+            <h4>小店打烊之后：一碗汤面的深夜镜头</h4>
+            <div class="sm">作者 <b>巷口食记</b> · 美食烹饪 · 时长 07:44</div>
+          </div>
+          <div class="row-stats">
+            <span>▶ <i>16.8万</i></span><span>♡ <i>1520</i></span><span>☆ <i>8804</i></span>
+            <button class="mini-btn js-like" type="button" data-count="1520" style="padding:3px 10px">♡</button>
+          </div>
+        </article>
+
+        <article class="video-row" data-title="从零搭建家庭后期色统一的三张色卡">
+          <span class="idx">06</span>
+          <div>
+            <h4>从零搭建家庭后期：色统一的三张色卡</h4>
+            <div class="sm">作者 <b>色温实验室</b> · 教程干货 · 时长 14:02</div>
+          </div>
+          <div class="row-stats">
+            <span>▶ <i>6.9万</i></span><span>♡ <i>604</i></span><span>☆ <i>1.6万</i></span>
+            <button class="mini-btn js-like" type="button" data-count="604" style="padding:3px 10px">♡</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S4 专题企划：三列等高 ================= -->
+<section class="block" id="topics" aria-labelledby="topicsTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">专题企划</span>
+      <h2 id="topicsTitle">正在更新的专题：波涛影视与创作者共同完成的三组企划</h2>
+      <p>每个专题由官方发起，创作者参与拍摄，观众决定推荐顺序。专题页面在官网长期保留，可反复观看与收藏。</p>
+    </div>
+
+    <div class="topic-grid">
+      <article class="topic">
+        <div class="topic-top">
+          <h3>浪声计划 · 第三季</h3>
+          <span class="status">更新中</span>
+        </div>
+        <p>围绕近海生活展开的年度专题，用影像记录风、潮、人与生计的关系。每集配一份拍摄手记，公开器材与参数。</p>
+        <ol>
+          <li>滩涂四十八小时（12-01 已上线）</li>
+          <li>渔港的凌晨三点（12-08 待更新）</li>
+          <li>一条船的第三次修补（12-15 待更新）</li>
+        </ol>
+        <span class="count">已收录 14 集 · 累计播放 3860 万</span>
+      </article>
+
+      <article class="topic">
+        <div class="topic-top">
+          <h3>城市边缘档案</h3>
+          <span class="status warm">征集期</span>
+        </div>
+        <p>把镜头对准城市与自然的接缝处：废弃码头、环城绿道、最后一班轮渡。面向全站创作者征集短片，通过审核即可进入官方推荐位。</p>
+        <ol>
+          <li>最后一班轮渡（创作者投稿）</li>
+          <li>环城绿道的四季（创作者投稿）</li>
+          <li>码头路灯下的十分钟（待拍摄）</li>
+        </ol>
+        <span class="count">投稿截止 12-20 · 已收 132 份作品</span>
+      </article>
+
+      <article class="topic">
+        <div class="topic-top">
+          <h3>幕后三十讲</h3>
+          <span class="status cool">连载</span>
+        </div>
+        <p>把专业流程拆成可执行的小步骤：分镜表、机位图、现场收音、素材命名、交付清单。适合刚开始独立创作的团队。</p>
+        <ol>
+          <li>第三讲：现场收音的三个备用方案</li>
+          <li>第四讲：素材命名与归档规范</li>
+          <li>第五讲：交付前的自检清单</li>
+        </ol>
+        <span class="count">已连载 18 讲 · 收藏率 42%</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S5 创作者矩阵：双列简介 ================= -->
+<section class="block" id="creators" aria-labelledby="creatorsTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">创作者矩阵</span>
+      <h2 id="creatorsTitle">在波涛影视持续更新的六位创作者</h2>
+      <p>他们来自不同城市与专业背景，共同点是愿意为一条片子反复拍摄。点击“查看简介”可展开完整档案。</p>
+    </div>
+
+    <div class="author-grid">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#2ee6a8,#7fe7c7)">海</div>
+        <div>
+          <h3>海雾记录者 <span class="badge">签约</span></h3>
+          <div class="field">海洋纪录 · 在地文化</div>
+          <p>长期驻扎浙东沿海，擅长在潮汐表与天气窗口之间寻找拍摄时机。作品保持现场原声，几乎不使用配乐。</p>
+          <div class="nums"><span>作品 <b>64</b></span><span>粉丝 <b>38.2万</b></span><span>获赞 <b>216万</b></span></div>
+          <button class="open-bio" type="button" data-author="海雾记录者|海洋纪录 · 在地文化|64|38.2万|1989 年生于宁波，纪录片导演。2016 年起用五年时间跟拍浙东三座渔港的冬汛与休渔，素材累计超过 900 小时。她坚持“先听环境音，再决定机位”，因此作品中几乎不使用背景音乐。2023 年加入波涛影视签约创作者，代表作《滩涂四十八小时》获年度口碑榜纪录类第一。">查看简介</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#ffd166,#f2a65a)">剪</div>
+        <div>
+          <h3>剪辑师阿岚 <span class="badge">签约</span></h3>
+          <div class="field">剪辑教学 · 创作幕后</div>
+          <p>从电视台后期转做独立创作，擅长把复杂流程讲清楚。每期视频附工程文件，供观众下载练习。</p>
+          <div class="nums"><span>作品 <b>91</b></span><span>粉丝 <b>52.6万</b></span><span>获赞 <b>341万</b></span></div>
+          <button class="open-bio" type="button" data-author="剪辑师阿岚|剪辑教学 · 创作幕后|91|52.6万|十年后期从业者，做过新闻、综艺与纪录片。2020 年开始在波涛影视更新《剪辑台上的一天》系列，主张“剪辑是做减法”。他习惯把整条时间线打印出来手写标记，再回到软件里落刀。公开的工程文件累计被下载 7 万余次，是最受欢迎的官方合作教程作者之一。">查看简介</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#8f7bff,#b9aaff)">巷</div>
+        <div>
+          <h3>巷口食记 <span class="badge">签约</span></h3>
+          <div class="field">美食烹饪 · 生活方式</div>
+          <p>只拍自己吃过的店，只记录愿意聊天的老板。镜头克制，重点放在手上的动作与锅里的声音。</p>
+          <div class="nums"><span>作品 <b>47</b></span><span>粉丝 <b>44.1万</b></span><span>获赞 <b>288万</b></span></div>
+          <button class="open-bio" type="button" data-author="巷口食记|美食烹饪 · 生活方式|47|44.1万|前餐饮从业者，现在专门拍摄深夜小馆。她有一套自己的规则：不进后厨摆拍、不要求老板重复动作、不剪辑掉真实的等待时间。作品《小店打烊之后》用一碗汤面串起整条街的收工时刻，被观众称为“最下饭的纪录片”。">查看简介</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#4fd1ff,#2b8cbe)">收</div>
+        <div>
+          <h3>收音笔记 <span class="badge">新锐</span></h3>
+          <div class="field">教程干货 · 实用技巧</div>
+          <p>专注现场收音与声景设计，常用最低成本方案做对照实验，把差异直接播给观众听。</p>
+          <div class="nums"><span>作品 <b>33</b></span><span>粉丝 <b>21.7万</b></span><span>获赞 <b>96万</b></span></div>
+          <button class="open-bio" type="button" data-author="收音笔记|教程干货 · 实用技巧|33|21.7万|声音指导出身，2022 年起在波涛影视更新收音实验系列。他习惯在同一个场景同时架设三套设备，再剪成可对比的片段。因为讲解清楚、结论明确，被很多新人称为“收音入门第一站”，也是平台官方器材指南的合作撰写者。">查看简介</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#7fe7c7,#2ee6a8)">慢</div>
+        <div>
+          <h3>慢工手作 <span class="badge">签约</span></h3>
+          <div class="field">手作DIY · 治愈影像</div>
+          <p>用手作过程做节奏，一条片子通常只讲一件事。她的镜头里，工具与材料比人物更常出现。</p>
+          <div class="nums"><span>作品 <b>58</b></span><span>粉丝 <b>29.8万</b></span><span>获赞 <b>152万</b></span></div>
+          <button class="open-bio" type="button" data-author="慢工手作|手作DIY · 治愈影像|58|29.8万|原本是平面设计师，因为一次修网的记录开始拍摄手作。她坚持每条视频只完成一个完整动作，不加速、不省略失败。作品常被观众当作睡前影像观看，评论区里多是“看完想动手做点什么”的留言。">查看简介</button>
+        </div>
+      </article>
+
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(140deg,#ff9db1,#e4687f)">色</div>
+        <div>
+          <h3>色温实验室 <span class="badge">新锐</span></h3>
+          <div class="field">深度测评 · 科技前沿</div>
+          <p>用可复现的对照实验测评机身与镜头，所有测试素材与数据表都在官网开放下载。</p>
+          <div class="nums"><span>作品 <b>26</b></span><span>粉丝 <b>17.3万</b></span><span>获赞 <b>81万</b></span></div>
+          <button class="open-bio" type="button" data-author="色温实验室|深度测评 · 科技前沿|26|17.3万|由两人组成的测评小组，负责拍摄与数据整理。他们坚持在同一光源、同一参数下完成对照，避免主观描述。每期附可下载的色卡与原始素材片段，方便观众自行验证，是平台“值得信赖”标签的常客。">查看简介</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S6 口碑榜 + 企业动态 ================= -->
+<section class="block" id="ranks" aria-labelledby="ranksTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">口碑榜与企业动态</span>
+      <h2 id="ranksTitle">年度口碑榜与官方发布：用数据与更新看长期运营</h2>
+      <p>榜单由观众投票与专业评审共同计算，每周更新一次；企业动态为官方发布，记录平台与创作者社区的每一步。</p>
+    </div>
+
+    <div class="rank-wrap">
+      <div>
+        <div class="rank-list">
+          <div class="rank-item">
+            <span class="no">01</span>
+            <div><h4>冬汛 · 浙东海岸线 第一集</h4><div class="sub">海雾记录者 · 纪录 · 口碑 9.6</div></div>
+            <div class="bar"><i style="width:96%"></i></div>
+          </div>
+          <div class="rank-item">
+            <span class="no">02</span>
+            <div><h4>剪辑台上的一天</h4><div class="sub">剪辑师阿岚 · 教程 · 口碑 9.4</div></div>
+            <div class="bar"><i style="width:93%"></i></div>
+          </div>
+          <div class="rank-item">
+            <span class="no">03</span>
+            <div><h4>小店打烊之后</h4><div class="sub">巷口食记 · 美食 · 口碑 9.2</div></div>
+            <div class="bar"><i style="width:89%"></i></div>
+          </div>
+          <div class="rank-item">
+            <span class="no">04</span>
+            <div><h4>海雾里的三条机位</h4><div class="sub">收音笔记 · 教程 · 口碑 9.0</div></div>
+            <div class="bar"><i style="width:86%"></i></div>
+          </div>
+          <div class="rank-item">
+            <span class="no">05</span>
+            <div><h4>跟着潮汐修一张网</h4><div class="sub">慢工手作 · 手作 · 口碑 8.8</div></div>
+            <div class="bar"><i style="width:82%"></i></div>
+          </div>
+          <div class="rank-item">
+            <span class="no">06</span>
+            <div><h4>色统一的三张色卡</h4><div class="sub">色温实验室 · 测评 · 口碑 8.6</div></div>
+            <div class="bar"><i style="width:78%"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rank-side">
+        <div class="side-card">
+          <h3>企业动态 · 官方发布</h3>
+          <ul class="update-list">
+            <li><time>12-01</time><span>《冬汛·浙东海岸线》第一集在官网与客户端同步上线，开放 4K 高清收藏。</span></li>
+            <li><time>11-28</time><span>「浪声计划」第三季征集开启，新增新人器材借用名额 20 个。</span></li>
+            <li><time>11-25</time><span>创作者中心上线 12 套剪辑工程模板，覆盖纪录、美食、教程三类内容。</span></li>
+            <li><time>11-20</time><span>年度口碑榜开放投票，每日可投 3 次，投票结果将参与年度放映会曲目安排。</span></li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>平台数据 · 持续运营</h3>
+          <ul class="update-list">
+            <li><time>收录</time><span>原创作品 1260+ 部，全部标注作者与授权信息。</span></li>
+            <li><time>社区</time><span>签约创作者 86 位，覆盖 21 个城市。</span></li>
+            <li><time>品质</time><span>4K 高清素材库累计 320TB，可授权商用。</span></li>
+            <li><time>口碑</time><span>年度用户满意度 96.4%，复看率 58%。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 用户评价：双列短评 ================= -->
+<section class="block" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">用户评价</span>
+      <h2 id="reviewsTitle">观众与创作者怎么看波涛影视</h2>
+      <p>来自官网留言、专题页评论与线下放映会问卷的真实反馈，已做匿名处理。</p>
+    </div>
+
+    <div class="comment-grid">
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#2ee6a8">林</span><b>林间看得见</b><span>12-01</span></div>
+        <div class="stars">★★★★★</div>
+        <p>滩涂那集我从头看到尾，没有旁白却一点不闷。海浪和木船的声音保留了，像在现场站着。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#ffd166">周</span><b>周未剪辑</b><span>11-30</span></div>
+        <div class="stars">★★★★★</div>
+        <p>工程文件下载后跟着做了一遍，素材命名规范这部分最实用，公司里也照搬了。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#8f7bff">阿</span><b>阿岚的观众</b><span>11-29</span></div>
+        <div class="stars">★★★★☆</div>
+        <p>教程很好，就是更新频率如果能再快一点就好了。每期信息量太大，需要看两遍。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#4fd1ff">小</span><b>小满不吃葱</b><span>11-28</span></div>
+        <div class="stars">★★★★★</div>
+        <p>深夜小馆那期，看完给家里打了电话。影像是有温度的，这点波涛影视做到了。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#ff9db1">海</span><b>海边散步的人</b><span>11-27</span></div>
+        <div class="stars">★★★★☆</div>
+        <p>希望多出一些适合手机观看的竖版短片，通勤路上看会更方便，横屏在手机上有点小。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#7fe7c7">陈</span><b>陈师傅的徒弟</b><span>11-26</span></div>
+        <div class="stars">★★★★★</div>
+        <p>作为刚入行的拍摄助理，这里的器材指南和对照测评帮我少走了很多弯路，数据都能下载。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="dot" style="background:#ffb482">投</span><b>投稿新人小何</b><span>11-25</span></div>
+        <div class="stars">★★★★★</div>
+        <p>投了两次都被退回，但编辑给了逐条修改意见，第三次通过后上了城市边缘档案，很踏实。</p>
+      </article>
+      <article class="comment wide">
+        <div class="who"><span class="dot" style="background:#b9aaff">放</span><b>放映会志愿者</b><span>11-22</span></div>
+        <div class="stars">★★★★★</div>
+        <p>参加过一次线下放映，片后主创留下来和观众聊了四十多分钟，从机位选择聊到为什么不用配乐。这种交流比刷短视频更能理解一条片子是怎么长出来的，也能感受到一个视频品牌在认真做社区。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 灵感 + FAQ 双栏 ================= -->
+<section class="block" id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">创作灵感与帮助</span>
+      <h2 id="faqTitle">在波涛影视开始你的下一次创作</h2>
+      <p>官方整理的创作灵感和常见问题，覆盖选题、拍摄、投稿、授权与社区规则。</p>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <h3 style="font-size:19px;font-weight:800;margin-bottom:16px">本季创作灵感 · 官方建议</h3>
+        <div class="idea-grid">
+          <div class="idea">
+            <b>脚本灵感：一个动作讲完一条片</b>
+            <p>选一件重复了多年的小事，只拍它完整发生一次，不加解释，让声音承担叙事。</p>
+          </div>
+          <div class="idea">
+            <b>标题建议：把时间写进标题</b>
+            <p>“四十八小时”“凌晨三点”比形容词更能让人停留，也更符合纪录类内容的表达方式。</p>
+          </div>
+          <div class="idea">
+            <b>剪辑思路：先铺环境音再上画面</b>
+            <p>用 6 秒纯环境音开场，观众会主动寻找画面信息，比直接上剪辑点更容易进入情境。</p>
+          </div>
+          <div class="idea">
+            <b>拍摄挑战：连续七天的同一机位</b>
+            <p>固定机位记录同一片天空或街口，第七天回看，时间的变化会自己说话。</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="font-size:19px;font-weight:800;margin-bottom:16px">常见问题</h3>
+        <div class="faq-list">
+          <details open>
+            <summary>如何在波涛影视投稿自己的作品？</summary>
+            <p>点击页面中的“我要投稿”或“提交作品”，填写作品标题、时长、标签与授权声明，上传成片链接或工程信息。初审通常在 3 个工作日内完成，通过后会收到分镜回执与上线时间。</p>
+          </details>
+          <details>
+            <summary>投稿作品有题材或格式要求吗？</summary>
+            <p>建议横版 16:9、分辨率不低于 1080P，音频无爆音。题材优先考虑纪录、教程、在地文化、手作与生活方式；涉及第三方音乐与影像素材需提供授权说明。</p>
+          </details>
+          <details>
+            <summary>平台上的素材可以商用吗？</summary>
+            <p>标注“开放授权”的素材可在官网授权通道申请商用，需保留来源信息并按授权范围使用。未标注的素材仅限个人学习，不得二次分发。</p>
+          </details>
+          <details>
+            <summary>新人创作者有哪些扶持？</summary>
+            <p>新人可申请器材借用、剪辑指导与选题辅导，每季度开放 20 个名额。「浪声计划」「城市边缘档案」等专题也面向新人单列评审通道。</p>
+          </details>
+          <details>
+            <summary>口碑榜的评分是怎么计算的？</summary>
+            <p>观众投票占 60%，专业评审占 40%，并结合完播率与收藏率做加权。每周更新一次，年度榜在次年 1 月公布并安排线下放映。</p>
+          </details>
+          <details>
+            <summary>如何联系官方合作或采访？</summary>
+            <p>可通过页面底部的合作邮箱提交需求，注明机构、用途与时间安排。品牌合作、素材授权与媒体采访由不同小组对接，一般 2 个工作日内回复。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 合作墙 ================= -->
+<section class="block" id="partners" aria-labelledby="partnersTitle">
+  <div class="container">
+    <div class="block-head">
+      <span class="kicker">合作品牌</span>
+      <h2 id="partnersTitle">与波涛影视共建影像生态的合作伙伴</h2>
+      <p>内容共创、器材支持、线下放映与公益项目，合作均以尊重创作者权益为前提。</p>
+    </div>
+    <div class="partner-wall">
+      <div class="partner"><span class="pico" style="background:#2ee6a8">潮</span><span><b>潮汐海洋基金会</b><span>公益影像合作</span></span></div>
+      <div class="partner"><span class="pico" style="background:#ffd166">岸</span><span><b>岸线文旅</b><span>在地文化共创</span></span></div>
+      <div class="partner"><span class="pico" style="background:#8f7bff">帧</span><span><b>帧率器材</b><span>拍摄器材支持</span></span></div>
+      <div class="partner"><span class="pico" style="background:#4fd1ff">声</span><span><b>声场录音</b><span>现场技术协作</span></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= S8 页脚 ================= -->
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" aria-label="返回波涛影视官网首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M2 16c3-5 5 2 8-3s5 1 8-3 4 2 4 2v6H2z" fill="#2ee6a8"/>
+              <circle cx="17" cy="7" r="3" fill="#ffd166"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">波涛<em>影视</em></span>
+            <span class="brand-sub">BOTAO FILM</span>
+          </span>
+        </a>
+        <p>波涛影视官方网站 · 版权所有。我们是一家专注原创影像的视频品牌企业，以专业拍摄与持续运营的创作者社区，输出高品质、值得信赖的精品内容。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#ranks">年度口碑榜</a>
+        <a href="#about">品牌解析</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#faq">常见问题</a>
+        <a href="#partners">合作品牌</a>
+      </div>
+      <div class="foot-col">
+        <h4>联系</h4>
+        <a href="#" class="js-copy" data-copy="hello@botao-film.example">合作邮箱</a>
+        <a href="#" class="js-open-submit">投稿入口</a>
+        <a href="#" class="js-share-page">分享本站</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 波涛影视官方网站 · 持续运营中</span>
+      <span class="beian">
+        <span>浙ICP备 2026001234 号</span>
+        <span>浙公网安备 33020003001234 号</span>
+        <span>内容授权 · 正版高清</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= 交互浮层 ================= -->
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+    <path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者简介弹窗 -->
+<div class="modal-mask" id="authorModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorModalTitle">创作者档案</h3>
+    <p id="authorModalMeta" style="color:#9fd8c6;margin-top:6px;font-size:13px"></p>
+    <p id="authorModalBio" style="margin-top:14px;line-height:1.85"></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿到波涛影视</h3>
+    <p>填写基本信息，编辑会在 3 个工作日内回复初审意见。请确保成片为原创，并标注素材授权情况。</p>
+    <form class="modal-fields" id="submitForm">
+      <input type="text" name="title" placeholder="作品标题" required>
+      <input type="text" name="author" placeholder="创作者昵称" required>
+      <textarea name="desc" placeholder="一句话简介：题材、时长、拍摄地" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">提交作品</button>
+        <button class="btn btn-ghost" type="button" data-close>稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享给同好</h3>
+    <p id="shareTarget" style="color:#9fd8c6;font-size:13px;margin-top:6px"></p>
+    <div class="share-row">
+      <button type="button" class="js-copy-page">复制链接</button>
+      <button type="button" data-share="微信">微信</button>
+      <button type="button" data-share="微博">微博</button>
+      <button type="button" data-share="QQ">QQ</button>
+    </div>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="commentTitle">写下你的看法</h3>
+    <p id="commentTarget" style="color:#9fd8c6;font-size:13px;margin-top:6px"></p>
+    <form class="modal-fields" id="commentForm">
+      <input type="text" name="nick" placeholder="你的昵称" required>
+      <textarea name="text" placeholder="说说这条片子打动你的地方" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">发布评论</button>
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 公告条收起 ---------- */
+  var announceBar = document.getElementById('announceBar');
+  var announceClose = document.getElementById('announceClose');
+  if (announceClose) {
+    announceClose.addEventListener('click', function(){
+      announceBar.style.display = 'none';
+      document.documentElement.style.setProperty('--sticky','74px');
+    });
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  if (burger) {
+    burger.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        mobileNav.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2300);
+  }
+
+  /* ---------- 搜索筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchMobile = document.getElementById('searchInputMobile');
+  var searchNote = document.getElementById('searchNote');
+  var searchables = Array.prototype.slice.call(document.querySelectorAll('[data-title]'));
+
+  function runSearch(q){
+    q = (q || '').trim();
+    var hit = 0;
+    searchables.forEach(function(el){
+      var text = (el.getAttribute('data-title') || '') + ' ' + el.textContent;
+      var match = !q || text.indexOf(q) !== -1;
+      if (el.classList.contains('video-row') || el.classList.contains('video-lead')) {
+        if (match) { el.classList.remove('hide-by-search'); hit++; }
+        else { el.classList.add('hide-by-search'); }
+      }
+    });
+    if (!q) {
+      searchNote.innerHTML = '';
+    } else {
+      searchNote.innerHTML = '关键词「<b>' + q.replace(/[<>&]/g,'') + '</b>」匹配到 <b>' + hit + '</b> 条视频内容';
+    }
+  }
+
+  function bindSearch(input){
+    if (!input) return;
+    input.addEventListener('input', function(){
+      runSearch(input.value);
+      if (searchInput && input !== searchInput) searchInput.value = input.value;
+      if (searchMobile && input !== searchMobile) searchMobile.value = input.value;
+    });
+  }
+  bindSearch(searchInput);
+  bindSearch(searchMobile);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if (likeBtn) {
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count') || '0', 10);
+      var b = likeBtn.querySelector('b');
+      var current = base + (liked ? 1 : 0);
+      if (b) {
+        b.textContent = current;
+        likeBtn.innerHTML = (liked ? '♥' : '♡') + ' 点赞 <b>' + current + '</b>';
+      } else {
+        likeBtn.textContent = (liked ? '♥' : '♡');
+      }
+      showToast(liked ? '已点赞，感谢支持原创影像' : '已取消点赞');
+      return;
+    }
+
+    var favBtn = e.target.closest('.js-fav');
+    if (favBtn) {
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+      return;
+    }
+
+    var shareBtn = e.target.closest('.js-share');
+    if (shareBtn) {
+      var card = shareBtn.closest('[data-title]');
+      openModal('shareModal');
+      document.getElementById('shareTarget').textContent = card ? card.getAttribute('data-title') : '波涛影视官方网站';
+      return;
+    }
+
+    var commentBtn = e.target.closest('.js-comment');
+    if (commentBtn) {
+      var c = commentBtn.closest('[data-title]');
+      openModal('commentModal');
+      document.getElementById('commentTarget').textContent = c ? '评论：' + c.getAttribute('data-title') : '评论';
+      return;
+    }
+
+    var authorBtn = e.target.closest('[data-author]');
+    if (authorBtn) {
+      var parts = authorBtn.getAttribute('data-author').split('|');
+      document.getElementById('authorModalTitle').textContent = parts[0] || '创作者';
+      document.getElementById('authorModalMeta').textContent = (parts[1] || '') + ' · 作品 ' + (parts[2] || '0') + ' · 粉丝 ' + (parts[3] || '0');
+      document.getElementById('authorModalBio').textContent = parts[4] || '';
+      openModal('authorModal');
+      return;
+    }
+  });
+
+  /* ---------- 弹窗控制 ---------- */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal-mask'));
+  function openModal(id){
+    var m = document.getElementById(id);
+    if (!m) return;
+    modals.forEach(function(x){ x.classList.remove('show'); x.setAttribute('aria-hidden','true'); });
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+    var first = m.querySelector('input,textarea,button');
+    if (first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeAllModals(){
+    modals.forEach(function(x){ x.classList.remove('show'); x.setAttribute('aria-hidden','true'); });
+  }
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', closeAllModals);
+  });
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){ if (e.target === m) closeAllModals(); });
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeAllModals(); });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text, okMsg){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg || '链接已复制');
+      }).catch(function(){
+        showToast('已选定内容，请手动复制');
+      });
+    } else {
+      showToast(okMsg || '链接已复制');
+    }
+  }
+  document.querySelectorAll('.js-copy').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText(el.getAttribute('data-copy') || '', '合作邮箱已复制');
+    });
+  });
+  document.querySelectorAll('.js-copy-page').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      copyText('波涛影视 · 原创影像官方网站', '页面链接已复制');
+    });
+  });
+  document.querySelectorAll('[data-share]').forEach(function(el){
+    el.addEventListener('click', function(){
+      showToast('已唤起' + el.getAttribute('data-share') + '分享');
+    });
+  });
+  document.querySelectorAll('.js-share-page, .js-open-submit').forEach(function(el){
+    el.addEventListener('click', function(e){
+      e.preventDefault();
+      if (el.classList.contains('js-open-submit')) openModal('submitModal');
+      else {
+        openModal('shareModal');
+        document.getElementById('shareTarget').textContent = '波涛影视官方网站';
+      }
+    });
+  });
+
+  /* ---------- 表单提交 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  if (submitForm) {
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeAllModals();
+      submitForm.reset();
+      showToast('投稿已提交，编辑将在 3 个工作日内回复');
+    });
+  }
+  var commentForm = document.getElementById('commentForm');
+  if (commentForm) {
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeAllModals();
+      commentForm.reset();
+      showToast('评论已发布，审核通过后展示');
+    });
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+        </html>
